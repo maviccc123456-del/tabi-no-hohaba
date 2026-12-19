@@ -1,0 +1,32 @@
+[
+  {
+    "gid": "golf_sengokuhara",
+    "area": "hakone",
+    "name": "箱根カントリー倶楽部",
+    "cart_available": true,
+    "step_free": true,
+    "price": 18000,
+    "slots": ["07:00", "09:00", "11:00"],
+    "source": "golf"
+  },
+  {
+    "gid": "golf_kawagoe",
+    "area": "kawagoe",
+    "name": "川越ゴルフクラブ",
+    "cart_available": true,
+    "step_free": false,
+    "price": 15000,
+    "slots": ["08:00", "10:00"],
+    "source": "golf"
+  },
+  {
+    "gid": "golf_atami",
+    "area": "atami",
+    "name": "熱海レイクゴルフ倶楽部",
+    "cart_available": true,
+    "step_free": true,
+    "price": 20000,
+    "slots": ["07:30", "09:30", "12:00"],
+    "source": "golf"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "hotel_id": "hotel_hakone1",
+    "area": "hakone",
+    "name": "箱根芦之湖 はなをり",
+    "badges": ["shuttle", "room_meal", "barrier_free_toilet", "elevator"],
+    "bath_distance_m": 15,
+    "price": 32000,
+    "image_url": "/mock/hotel_hakone1.jpg",
+    "shuttle_available": true,
+    "room_meal": true,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_hakone2",
+    "area": "hakone",
+    "name": "箱根小涌園 天悠",
+    "badges": ["step_free", "elevator", "barrier_free_toilet"],
+    "bath_distance_m": 30,
+    "price": 28000,
+    "image_url": "/mock/hotel_hakone2.jpg",
+    "shuttle_available": true,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_hakone3",
+    "area": "hakone",
+    "name": "箱根強羅 星のや",
+    "badges": ["step_free", "shuttle", "barrier_free_toilet"],
+    "bath_distance_m": 40,
+    "price": 48000,
+    "image_url": "/mock/hotel_hakone3.jpg",
+    "shuttle_available": true,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_hakone4",
+    "area": "hakone",
+    "name": "箱根湯本ホテル",
+    "badges": ["elevator"],
+    "bath_distance_m": 90,
+    "price": 18000,
+    "image_url": "/mock/hotel_hakone4.jpg",
+    "shuttle_available": false,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_kawagoe1",
+    "area": "kawagoe",
+    "name": "川越プリンスホテル",
+    "badges": ["elevator", "barrier_free_toilet"],
+    "bath_distance_m": 20,
+    "price": 15000,
+    "image_url": "/mock/hotel_kawagoe1.jpg",
+    "shuttle_available": false,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_kawagoe2",
+    "area": "kawagoe",
+    "name": "小江戸川越 蔵の街ホテル",
+    "badges": ["step_free", "room_meal", "barrier_free_toilet"],
+    "bath_distance_m": 25,
+    "price": 22000,
+    "image_url": "/mock/hotel_kawagoe2.jpg",
+    "shuttle_available": false,
+    "room_meal": true,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_kawagoe3",
+    "area": "kawagoe",
+    "name": "川越東武ホテル",
+    "badges": ["elevator"],
+    "bath_distance_m": 110,
+    "price": 12000,
+    "image_url": "/mock/hotel_kawagoe3.jpg",
+    "shuttle_available": false,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_atami1",
+    "area": "atami",
+    "name": "熱海 ふふ熱海",
+    "badges": ["shuttle", "room_meal", "elevator", "barrier_free_toilet"],
+    "bath_distance_m": 12,
+    "price": 35000,
+    "image_url": "/mock/hotel_atami1.jpg",
+    "shuttle_available": true,
+    "room_meal": true,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_atami2",
+    "area": "atami",
+    "name": "ホテルニューアカオ 羽衣の間",
+    "badges": ["step_free", "elevator"],
+    "bath_distance_m": 35,
+    "price": 26000,
+    "image_url": "/mock/hotel_atami2.jpg",
+    "shuttle_available": true,
+    "room_meal": false,
+    "source": "demo_travel"
+  },
+  {
+    "hotel_id": "hotel_atami3",
+    "area": "atami",
+    "name": "アタミベイリゾート",
+    "badges": ["elevator", "barrier_free_toilet"],
+    "bath_distance_m": 80,
+    "price": 16000,
+    "image_url": "/mock/hotel_atami3.jpg",
+    "shuttle_available": false,
+    "room_meal": false,
+    "source": "demo_travel"
+  }
+]

@@ -1,0 +1,531 @@
+[
+  {
+    "room_id": "rm_collect",
+    "title": "箱根 温泉の旅（招待中）",
+    "date_offset_days": 21,
+    "headcount": 4,
+    "budget_per_person": 30000,
+    "area": "hakone",
+    "activity": "onsen",
+    "nights": 1,
+    "phase": "collecting",
+    "selected_plan_id": null,
+    "purpose": {
+      "places": [
+        "大涌谷"
+      ],
+      "activities": [
+        "温泉"
+      ],
+      "foods": [
+        "そば"
+      ]
+    },
+    "members": [
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "constraint": null
+      }
+    ]
+  },
+  {
+    "room_id": "rm_confirm",
+    "title": "川越 歴史散策の旅（確定前）",
+    "date_offset_days": 14,
+    "headcount": 6,
+    "budget_per_person": 20000,
+    "area": "kawagoe",
+    "activity": "sightseeing",
+    "nights": 0,
+    "phase": "confirmed",
+    "selected_plan_id": null,
+    "purpose": {
+      "places": [
+        "蔵造りの街並み"
+      ],
+      "activities": [
+        "歴史散策"
+      ],
+      "foods": [
+        "いもけんぴ"
+      ]
+    },
+    "members": [
+      {
+        "user_id": "u_yamada",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 100,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_nakamura",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": true,
+          "hearing_support": false,
+          "break_every_min": 80,
+          "tapped_parts": [
+            "foot"
+          ]
+        }
+      },
+      {
+        "user_id": "u_ito",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 70,
+          "tapped_parts": [
+            "hip"
+          ]
+        }
+      },
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 75,
+          "tapped_parts": [
+            "lower_back"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "room_id": "rm_planning",
+    "title": "熱海 ふたりのんびり旅（計画中）",
+    "date_offset_days": 10,
+    "headcount": 4,
+    "budget_per_person": 35000,
+    "area": "atami",
+    "activity": "onsen",
+    "nights": 1,
+    "phase": "planning",
+    "selected_plan_id": null,
+    "purpose": {
+      "places": [
+        "MOA美術館"
+      ],
+      "activities": [
+        "温泉"
+      ],
+      "foods": [
+        "魚介"
+      ]
+    },
+    "members": [
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 75,
+          "tapped_parts": [
+            "lower_back"
+          ]
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_kobayashi",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "shoulder",
+            "eye"
+          ]
+        }
+      },
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      }
+    ]
+  },
+  {
+    "room_id": "rm_selected",
+    "title": "箱根 湯本の旅（確定済み）",
+    "date_offset_days": 7,
+    "headcount": 4,
+    "budget_per_person": 32000,
+    "area": "hakone",
+    "activity": "onsen",
+    "nights": 1,
+    "phase": "selected",
+    "selected_plan_id": "p_std",
+    "purpose": {
+      "places": [
+        "箱根神社"
+      ],
+      "activities": [
+        "温泉"
+      ],
+      "foods": [
+        "ラーメン"
+      ]
+    },
+    "members": [
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 75,
+          "tapped_parts": [
+            "lower_back"
+          ]
+        }
+      },
+      {
+        "user_id": "u_yamada",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 100,
+          "tapped_parts": []
+        }
+      }
+    ]
+  },
+  {
+    "room_id": "rm_traveling",
+    "title": "箱根 当日の旅",
+    "date_offset_days": 0,
+    "headcount": 7,
+    "budget_per_person": 30000,
+    "area": "hakone",
+    "activity": "onsen",
+    "nights": 1,
+    "phase": "traveling",
+    "selected_plan_id": "p_std",
+    "virtual_clock_min": 180,
+    "purpose": {
+      "places": [
+        "大涌谷"
+      ],
+      "activities": [
+        "温泉"
+      ],
+      "foods": []
+    },
+    "members": [
+      {
+        "user_id": "u_watanabe",
+        "is_organizer": false,
+        "cumulative_steps": 3200,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 120,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_nakamura",
+        "is_organizer": false,
+        "cumulative_steps": 3350,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": true,
+          "hearing_support": false,
+          "break_every_min": 80,
+          "tapped_parts": [
+            "foot"
+          ]
+        }
+      },
+      {
+        "user_id": "u_ito",
+        "is_organizer": false,
+        "cumulative_steps": 2900,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 70,
+          "tapped_parts": [
+            "hip"
+          ]
+        }
+      },
+      {
+        "user_id": "u_kobayashi",
+        "is_organizer": false,
+        "cumulative_steps": 3050,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "shoulder",
+            "eye"
+          ]
+        }
+      },
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "cumulative_steps": 2800,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "cumulative_steps": 2650,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "cumulative_steps": 3100,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 75,
+          "tapped_parts": [
+            "lower_back"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "room_id": "rm_done",
+    "title": "川越 陶芸と甘味の旅（旅後）",
+    "date_offset_days": -21,
+    "headcount": 4,
+    "budget_per_person": 25000,
+    "area": "kawagoe",
+    "activity": "sightseeing",
+    "nights": 0,
+    "phase": "done",
+    "selected_plan_id": "p_std",
+    "purpose": {
+      "places": [
+        "菓子屋横丁"
+      ],
+      "activities": [
+        "買い物"
+      ],
+      "foods": [
+        "団子"
+      ]
+    },
+    "members": [
+      {
+        "user_id": "u_sato",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 75,
+          "tapped_parts": [
+            "lower_back"
+          ]
+        }
+      },
+      {
+        "user_id": "u_suzuki",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": false,
+          "toilet_frequent": true,
+          "hearing_support": true,
+          "break_every_min": 60,
+          "tapped_parts": [
+            "knee",
+            "ear"
+          ]
+        }
+      },
+      {
+        "user_id": "u_yamada",
+        "is_organizer": false,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 100,
+          "tapped_parts": []
+        }
+      },
+      {
+        "user_id": "u_tanaka",
+        "is_organizer": true,
+        "constraint": {
+          "walk_limit_min": 60,
+          "stairs_ok": true,
+          "toilet_frequent": false,
+          "hearing_support": false,
+          "break_every_min": 90,
+          "tapped_parts": []
+        }
+      }
+    ]
+  }
+]

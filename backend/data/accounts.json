@@ -1,0 +1,114 @@
+[
+  {
+    "user_id": "u_tanaka",
+    "display_name": "田中",
+    "demo": true,
+    "profile": {
+      "walk_limit_min": 30,
+      "stairs_ok": true,
+      "toilet_frequent": false,
+      "hearing_support": false,
+      "break_every_min": 90,
+      "tapped_parts": [],
+      "source": "tap"
+    }
+  },
+  {
+    "user_id": "u_suzuki",
+    "display_name": "鈴木",
+    "demo": true,
+    "profile": {
+      "walk_limit_min": 20,
+      "stairs_ok": false,
+      "toilet_frequent": true,
+      "hearing_support": true,
+      "break_every_min": 60,
+      "tapped_parts": ["knee", "ear"],
+      "source": "both"
+    }
+  },
+  {
+    "user_id": "u_sato",
+    "display_name": "佐藤",
+    "demo": true,
+    "profile": {
+      "walk_limit_min": 25,
+      "stairs_ok": true,
+      "toilet_frequent": false,
+      "hearing_support": false,
+      "break_every_min": 75,
+      "tapped_parts": ["lower_back"],
+      "source": "tap"
+    }
+  },
+  {
+    "user_id": "u_yamada",
+    "display_name": "山田",
+    "demo": false,
+    "profile": {
+      "walk_limit_min": 40,
+      "stairs_ok": true,
+      "toilet_frequent": false,
+      "hearing_support": false,
+      "break_every_min": 100,
+      "tapped_parts": [],
+      "source": "tap"
+    }
+  },
+  {
+    "user_id": "u_nakamura",
+    "display_name": "中村",
+    "demo": false,
+    "profile": {
+      "walk_limit_min": 35,
+      "stairs_ok": true,
+      "toilet_frequent": true,
+      "hearing_support": false,
+      "break_every_min": 80,
+      "tapped_parts": ["foot"],
+      "source": "both"
+    }
+  },
+  {
+    "user_id": "u_ito",
+    "display_name": "伊藤",
+    "demo": false,
+    "profile": {
+      "walk_limit_min": 30,
+      "stairs_ok": false,
+      "toilet_frequent": false,
+      "hearing_support": false,
+      "break_every_min": 70,
+      "tapped_parts": ["hip"],
+      "source": "tap"
+    }
+  },
+  {
+    "user_id": "u_kobayashi",
+    "display_name": "小林",
+    "demo": false,
+    "profile": {
+      "walk_limit_min": 20,
+      "stairs_ok": false,
+      "toilet_frequent": true,
+      "hearing_support": true,
+      "break_every_min": 60,
+      "tapped_parts": ["knee", "shoulder", "eye"],
+      "source": "both"
+    }
+  },
+  {
+    "user_id": "u_watanabe",
+    "display_name": "渡辺",
+    "demo": false,
+    "profile": {
+      "walk_limit_min": 50,
+      "stairs_ok": true,
+      "toilet_frequent": false,
+      "hearing_support": false,
+      "break_every_min": 120,
+      "tapped_parts": [],
+      "source": "tap"
+    }
+  }
+]

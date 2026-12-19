@@ -1,0 +1,54 @@
+[
+  {
+    "area": "hakone",
+    "date": "2026-09-20",
+    "disclaimer": "暑さ指数（環境情報）です。健康状態の診断は行いません。",
+    "hourly": [
+      { "hour": 8, "temp_c": 18.0, "humidity": 70, "wbgt": 17.0, "rain_chance": 10 },
+      { "hour": 9, "temp_c": 19.5, "humidity": 66, "wbgt": 18.5, "rain_chance": 10 },
+      { "hour": 10, "temp_c": 21.0, "humidity": 62, "wbgt": 20.0, "rain_chance": 15 },
+      { "hour": 11, "temp_c": 22.5, "humidity": 58, "wbgt": 21.5, "rain_chance": 20 },
+      { "hour": 12, "temp_c": 23.5, "humidity": 55, "wbgt": 23.0, "rain_chance": 25 },
+      { "hour": 13, "temp_c": 24.0, "humidity": 54, "wbgt": 23.5, "rain_chance": 30 },
+      { "hour": 14, "temp_c": 24.5, "humidity": 53, "wbgt": 24.0, "rain_chance": 35 },
+      { "hour": 15, "temp_c": 24.0, "humidity": 55, "wbgt": 23.5, "rain_chance": 40 },
+      { "hour": 16, "temp_c": 23.0, "humidity": 60, "wbgt": 22.5, "rain_chance": 45 },
+      { "hour": 17, "temp_c": 21.5, "humidity": 65, "wbgt": 20.5, "rain_chance": 40 },
+      { "hour": 18, "temp_c": 20.0, "humidity": 70, "wbgt": 19.0, "rain_chance": 30 }
+    ]
+  },
+  {
+    "area": "kawagoe",
+    "date": "2026-09-20",
+    "disclaimer": "暑さ指数（環境情報）です。健康状態の診断は行いません。",
+    "hourly": [
+      { "hour": 8, "temp_c": 20.0, "humidity": 65, "wbgt": 19.0, "rain_chance": 5 },
+      { "hour": 9, "temp_c": 22.0, "humidity": 60, "wbgt": 21.0, "rain_chance": 5 },
+      { "hour": 10, "temp_c": 24.0, "humidity": 55, "wbgt": 23.5, "rain_chance": 10 },
+      { "hour": 11, "temp_c": 25.5, "humidity": 50, "wbgt": 25.0, "rain_chance": 15 },
+      { "hour": 12, "temp_c": 26.5, "humidity": 48, "wbgt": 26.0, "rain_chance": 20 },
+      { "hour": 13, "temp_c": 27.0, "humidity": 47, "wbgt": 26.5, "rain_chance": 25 },
+      { "hour": 14, "temp_c": 27.5, "humidity": 46, "wbgt": 27.0, "rain_chance": 30 },
+      { "hour": 15, "temp_c": 27.0, "humidity": 48, "wbgt": 26.5, "rain_chance": 30 },
+      { "hour": 16, "temp_c": 26.0, "humidity": 52, "wbgt": 25.5, "rain_chance": 25 },
+      { "hour": 17, "temp_c": 24.5, "humidity": 57, "wbgt": 23.5, "rain_chance": 20 }
+    ]
+  },
+  {
+    "area": "atami",
+    "date": "2026-09-20",
+    "disclaimer": "暑さ指数（環境情報）です。健康状態の診断は行いません。",
+    "hourly": [
+      { "hour": 8, "temp_c": 23.0, "humidity": 75, "wbgt": 23.0, "rain_chance": 20 },
+      { "hour": 9, "temp_c": 24.5, "humidity": 70, "wbgt": 24.5, "rain_chance": 20 },
+      { "hour": 10, "temp_c": 26.0, "humidity": 65, "wbgt": 26.0, "rain_chance": 25 },
+      { "hour": 11, "temp_c": 27.5, "humidity": 60, "wbgt": 27.5, "rain_chance": 30 },
+      { "hour": 12, "temp_c": 28.5, "humidity": 58, "wbgt": 28.5, "rain_chance": 35 },
+      { "hour": 13, "temp_c": 29.0, "humidity": 57, "wbgt": 29.0, "rain_chance": 40 },
+      { "hour": 14, "temp_c": 29.5, "humidity": 56, "wbgt": 29.5, "rain_chance": 45 },
+      { "hour": 15, "temp_c": 29.0, "humidity": 60, "wbgt": 28.5, "rain_chance": 45 },
+      { "hour": 16, "temp_c": 28.0, "humidity": 64, "wbgt": 27.5, "rain_chance": 40 },
+      { "hour": 17, "temp_c": 26.5, "humidity": 68, "wbgt": 26.0, "rain_chance": 35 }
+    ]
+  }
+]
